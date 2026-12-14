@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pescador de Ofertas</title>
+<meta name="description" content="Sistema para identificar ofertas, analisar preços e organizar produtos para divulgação em canal público de afiliados.">
+<style>
+  :root {
+    --azul-marinho: #0b1f3a;
+    --azul-eletrico: #1e6bff;
+    --turquesa: #19c3c8;
+    --verde-limao: #b7f23a;
+    --fundo: #f4f8fc;
+    --texto: #1b2a3d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, var(--azul-marinho), var(--azul-eletrico));
+    color: #fff;
+    padding: 64px 20px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 8px; font-size: 2.4rem; }
+  header .slogan { color: var(--verde-limao); font-weight: 600; font-size: 1.1rem; margin: 0; }
+  header .sub { margin-top: 14px; opacity: .9; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; }
+  section { background: #fff; border-radius: 12px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(11,31,58,.07); }
+  h2 { color: var(--azul-marinho); margin-top: 0; border-left: 5px solid var(--turquesa); padding-left: 12px; }
+  ol, ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .selo { display: inline-block; background: var(--verde-limao); color: var(--azul-marinho); font-weight: 700; padding: 4px 12px; border-radius: 999px; font-size: .85rem; }
+  footer { text-align: center; padding: 24px 20px; color: #5a6b80; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎣 Pescador de Ofertas</h1>
+  <p class="slogan">Fisgue as melhores ofertas. Economize. Divulgue. Ganhe.</p>
+  <p class="sub">Encontre oportunidades. Economize com inteligência.</p>
+</header>
+
+<main>
+
+  <section>
+    <span class="selo">Projeto em desenvolvimento</span>
+    <h2>O que é</h2>
+    <p>
+      O <strong>Pescador de Ofertas</strong> é um sistema para identificar ofertas, analisar preços e
+      organizar produtos do Mercado Livre, preparando as melhores oportunidades para divulgação em um
+      canal público de afiliados.
+    </p>
+    <p>
+      O objetivo é reduzir o trabalho manual de pesquisa e seleção de produtos, mantendo uma base
+      organizada e confiável de ofertas.
+    </p>
+  </section>
+
+  <section>
+    <h2>Como funciona</h2>
+    <ol>
+      <li>Consulta produtos por categoria e palavra-chave por meio da API oficial do Mercado Livre.</li>
+      <li>Organiza e valida as informações coletadas (título, preço, categoria, disponibilidade).</li>
+      <li>Armazena os dados em um banco local, evitando produtos duplicados.</li>
+      <li>Analisa os preços para identificar oportunidades relevantes.</li>
+      <li>Prepara as ofertas selecionadas para divulgação com links do programa de afiliados.</li>
+      <li>Repete o processo em intervalos programados.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Uso da API do Mercado Livre</h2>
+    <ul>
+      <li>Utiliza apenas os recursos oficiais de integração do Mercado Livre.</li>
+      <li>Realiza somente <strong>consultas de leitura</strong> (produtos e categorias).</li>
+      <li>Não acessa dados de compradores nem gerencia vendas ou anúncios de terceiros.</li>
+      <li>Respeita os limites de requisições e os termos de uso da plataforma.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Compromissos com o público</h2>
+    <ul>
+      <li>Divulgação clara de que o conteúdo é publicitário (links de afiliado).</li>
+      <li>Preços e descontos informados de forma fiel, sem informações enganosas.</li>
+      <li>Nenhum mecanismo artificial para gerar cliques ou visualizações.</li>
+      <li>Cumprimento das regras do programa de afiliados do Mercado Livre.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Canal de divulgação</h2>
+    <p>
+      As ofertas são divulgadas em um canal público do WhatsApp, cadastrado no programa de afiliados
+      do Mercado Livre.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  Pescador de Ofertas &copy; 2026 &mdash; Projeto independente, sem vínculo oficial com o Mercado Livre.
+</footer>
+
+</body>
+</html>
